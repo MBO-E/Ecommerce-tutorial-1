@@ -48,7 +48,7 @@ export function CheckoutPage() {
                   <div className="delivery-option">
                     <input
                       type="radio"
-                      checked
+                      defaultChecked={true}
                       className="delivery-option-input"
                       name="delivery-option-1"
                     />
@@ -143,7 +143,7 @@ export function CheckoutPage() {
                   <div className="delivery-option">
                     <input
                       type="radio"
-                      checked
+                      defaultChecked={true}
                       className="delivery-option-input"
                       name="delivery-option-2"
                     />
