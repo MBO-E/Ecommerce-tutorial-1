@@ -1,10 +1,10 @@
 import axios from "axios";
+import { useEffect, useState } from "react";
 import { Routes, Route } from "react-router";
 import { HomePage } from "./pages/HomePage";
 import { CheckoutPage } from "./pages/CheckoutPage";
 import { OrdersPage } from "./pages/OrdersPage";
 import "./App.css";
-import { useEffect, useState } from "react";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -18,7 +18,7 @@ function App() {
     <Routes>
       <Route index element={<HomePage cart={cart} />} />
       <Route path="checkout" element={<CheckoutPage cart={cart} />} />
-      <Route path="orders" element={<OrdersPage />} />
+      <Route path="orders" element={<OrdersPage cart={cart} />} />
     </Routes>
   );
 }
