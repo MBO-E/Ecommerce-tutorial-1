@@ -12,8 +12,8 @@ function App() {
   useEffect(() => {
     axios.get("/api/cart-items?expand=product").then((response) => {
       setCart(response.data);
-    }, []);
-  });
+    });
+  }, []);
   return (
     <Routes>
       <Route index element={<HomePage cart={cart} />} />
