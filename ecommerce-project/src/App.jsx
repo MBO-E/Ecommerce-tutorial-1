@@ -7,7 +7,7 @@ import "./App.css";
 import { useEffect, useState } from "react";
 
 function App() {
-  const [cart, setCart] = useState("0");
+  const [cart, setCart] = useState([]);
 
   useEffect(() => {
     axios.get("/api/cart-items?expand=product").then((response) => {
