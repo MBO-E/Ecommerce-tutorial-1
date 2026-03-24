@@ -2,7 +2,7 @@ import dayjs from "dayjs";
 import { formatMoney } from "../../utils/money";
 import { DeliveryOptions } from "./DeliveryOptions";
 
-export function OrderSummery({ deliveryOptions, cart }) {
+export function OrderSummery({ deliveryOptions, cart, loadCart }) {
   return (
     <div className="order-summary">
       {deliveryOptions.length > 0 &&
@@ -18,7 +18,7 @@ export function OrderSummery({ deliveryOptions, cart }) {
               <div className="delivery-date">
                 Delivery date:
                 {dayjs(selectedDeliveryOption.estimatedDeliveryTimeMs).format(
-                  "dddd, MMMM D",
+                  " dddd, MMMM D",
                 )}
               </div>
 
@@ -48,6 +48,7 @@ export function OrderSummery({ deliveryOptions, cart }) {
                 <DeliveryOptions
                   deliveryOptions={deliveryOptions}
                   cartItem={cartItem}
+                  loadCart={loadCart}
                 />
               </div>
             </div>
