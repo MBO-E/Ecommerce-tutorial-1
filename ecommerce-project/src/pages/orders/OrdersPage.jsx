@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Header } from "../../components/Header";
 import "./OrdersPage.css";
 import { OrderGrid } from "./OrderGrid";
-export function OrdersPage({ cart }) {
+export function OrdersPage({ cart, loadCart }) {
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
@@ -20,7 +20,7 @@ export function OrdersPage({ cart }) {
 
       <div className="orders-page">
         <div className="page-title">Your Orders</div>
-        <OrderGrid orders={orders} />
+        <OrderGrid orders={orders} loadCart={loadCart} />
       </div>
     </>
   );
